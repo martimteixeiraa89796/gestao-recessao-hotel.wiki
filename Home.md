@@ -3,8 +3,8 @@
 
 # Gestão
 **Tabelas**
-1. Cliente - A tabela _Cliente_ armazena todas as informações relacionadas aos clientes do hotel, incluindo dados pessoais essenciais.
-2. Hospedes - A tabela _Hospedes_ contém os registros dos indivíduos que estão hospedados no hotel, podendo ser diferentes do cliente que fez a reserva
+1. Cliente - A tabela _Cliente_ armazena todas as informações relacionadas aos clientes do hotel.
+2. Hospedes - A tabela _Hospedes_ contém os registros dos indivíduos que estão hospedados no hotel.
 3. Reserva - A tabela _Reserva_ é responsável por registrar todas as informações relativas a uma reserva efetuada no hotel.
 4. Tipo de Reserva - A tabela _Tipo de Reserva_ categoriza os diferentes tipos de reserva que podem ser realizadas.
 5. Quarto - A tabela _Quarto_ armazena informações sobre as unidades de hospedagem do hotel.
