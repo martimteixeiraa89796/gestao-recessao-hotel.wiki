@@ -183,3 +183,73 @@ Dependendo da tua versão, ele executa:
 * menus ou interface de terminal
 * chamadas às funções CRUD
 * operações principais da recepção do hotel
+
+# Guia de Utilização da Aplicação
+
+## 1. Iniciar a aplicação
+
+Para começar, basta executar: `python main.py`
+
+Ao iniciar, o programa:
+1. Verifica automaticamente se a base de dados existe
+2. Cria ou atualiza as tabelas necessárias (usando `verificar_e_atualizar_bd.verificador_tabelas()`)
+
+Depois disso, o menu principal aparece.
+
+## 2. Menu Principal
+
+O utilizador vê um menu com 4 opções:
+
+1. Visualizar dados
+2. Atualizar dados
+3. Inserir dados
+4. Apagar dados
+
+A navegação funciona selecionando um número ou opção através do módulo `ferramentas_escolha`.
+
+## 3. Visualizar dados
+
+Ao escolher "**Visualizar dados**", aparecem duas opções:
+
+* Ver Tabelas -> mostra todas as tabelas disponíveis e seleciona uma para ver todos os seus registos (usa `funcoes_sqlite_select.select_geral_escolha()`)
+* Dados específicos -> _ainda não está disponível_
+
+Após mostrar os dados, o sistema espera que primes **Enter**.
+
+## 4. Atualizar dados
+
+A opção "**Atualizar dados**" abre o módulo:
+* `funcoes_sqlite_update.update_geral_escolha()`
+
+Aqui podes:
+* escolher a tabela
+* escolher o campo
+* escrever o novo valor
+* definir qual registo queres alterar
+
+## 5. Inserir dados
+
+A opção "**Inserir dados**" chama:
+* `funcoes_sqlite_insert.mapeador_inserts()`
+
+O processo é:
+1. Escolher a tabela onde queres inserir dados
+2. Preencher os campos solicitados
+3. Confirmar a operação
+Cada tabela tem a sua lógica de inserção.
+
+## 6. Apagar dados
+
+Se escolheres "**Apagar dados**", aparecem duas opções:
+* Apagar todos os dados -> elimina todos os registos de uma tabela (usa `limpar_tabela_geral_escolha()`)
+* Apagar dado específico -> apaga um registo à tua escolha (usa `delete_geral_escolha()`)
+
+O sistema irá pedir:
+* qual tabela queres limpar
+* ou qual item queres eliminar
+
+## 7. Continuar
+
+Depois de qualquer operação, o programa pede: _Prima Enter para continuar..._
+
+Isso serve para voltar ao menu principal.
