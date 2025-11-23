@@ -15,7 +15,7 @@ O objetivo é fornecer uma aplicação simples, modular e de fácil manutenção
 
 A estrutura do repositório está organizada por módulos, cada um responsável por uma parte específica do sistema:
 
-<img width="585" height="291" alt="image" src="https://github.com/user-attachments/assets/21645778-199a-4065-8c10-3679dd534eaf" />
+![Estrutura ficheiro](https://github.com/user-attachments/assets/21645778-199a-4065-8c10-3679dd534eaf)
 
 O projeto segue o padrão CRUD (Create, Read, Update, Delete), garantindo simplicidade e clareza na organização do código.
 
@@ -24,6 +24,8 @@ O projeto segue o padrão CRUD (Create, Read, Update, Delete), garantindo simpli
 A aplicação utiliza uma base de dados SQLite, por ser leve, integrada em Python e não exigir instalação externa.
 
 ## 3.1 Visão geral
+
+![Base de dados](https://raw.githubusercontent.com/martimteixeiraa89796/gestao-recessao-hotel/refs/heads/main/Screenshot%202025-11-23%20202130.png)
 
 A aplicação usa uma base de dados SQLite para armazenar:
 
